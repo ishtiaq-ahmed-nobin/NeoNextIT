@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - NeoNext IT</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <i class="fas fa-code me-2"></i>NeoNext<span>IT</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="software.html">Software</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section class="page-hero" style="background-image: url('assets/img/contact-bg.jpg');">
+    <div class="container">
+        <h1>Get In Touch</h1>
+        <p class="lead">Ready to start your next project? Let's talk!</p>
+    </div>
+</section>
+
+<section class="py-5">
+    <div class="container">
+        <div class="row mb-5">
+            <div class="col-lg-4 mb-4">
+                <div class="contact-info-box">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h5>Our Office</h5>
+                    <p>213 Banani <br>Gulshan, Dhaka<br>Bangladesh</p>
+                </div>
+
+                <div class="contact-info-box">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h5>Phone Number</h5>
+                    <p>+88-01677704161</p>
+                </div>
+
+                <div class="contact-info-box">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h5>Email Address</h5>
+                    <p>info@neonextit.com<br>support@neonextit.com</p>
+                </div>
+
+                <div class="contact-info-box">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h5>Business Hours</h5>
+                    <p>Saturday - Thursday: 9AM - 6PM<br>Saturday: 10AM - 4PM<br>Friday: Closed</p>
+                </div>
+            </div>
+
+            <div class="col-lg-8">
+                <div class="card">
+                    <div class="card-body">
+                        <h4 class="card-title mb-4">Send us a Message</h4>
+
+                        <form id="contactForm">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="name" class="form-label">Full Name *</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="email" class="form-label">Email Address *</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="subject" class="form-label">Subject</label>
+                                <input type="text" class="form-control" id="subject">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="service" class="form-label">Service Interested In</label>
+                                <select class="form-control" id="service">
+                                    <option value="">Select a service</option>
+                                    <option value="software">Custom Software Development</option>
+                                    <option value="web">Web Architecture & Design</option>
+                                    <option value="mobile">Mobile App Development</option>
+                                    <option value="uiux">UI/UX Design</option>
+                                    <option value="cloud">Cloud Integration</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Message *</label>
+                                <textarea class="form-control" id="message" rows="5" required></textarea>
+                            </div>
+
+                            <div class="mb-3">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="newsletter">
+                                    <label class="form-check-label" for="newsletter">
+                                        Subscribe to our newsletter
+                                    </label>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-lg w-100">Send Message</button>
+
+                            <div id="formSuccess" class="form-success mt-3">
+                                <i class="fas fa-check-circle text-success me-2"></i>
+                                Thank you for your message! We'll get back to you soon.
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-12">
+                <h3 class="mb-4">Find Us</h3>
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.136604810773!2d90.379516!3d23.7781494!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c7921c87c307%3A0xc9e8456cd1e470d9!2sIDB%20Bhaban!5e0!3m2!1sen!2sbd!4v1767395788044!5m2!1sen!2sbd"
+                            width="100%"
+                            height="400"
+                            style="border:0;"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="live-chat">
+    <i class="fas fa-comment"></i>
+</div>
+
+<footer class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-4 mb-4">
+                <h5>NeoNext IT</h5>
+                <p>Defining the Next Era of Technology through innovative solutions.</p>
+                <div class="social-icons mt-4">
+                    <a href="#" class="me-3"><i class="fab fa-linkedin fa-2x"></i></a>
+                    <a href="#" class="me-3"><i class="fab fa-twitter fa-2x"></i></a>
+                    <a href="#" class="me-3"><i class="fab fa-github fa-2x"></i></a>
+                </div>
+            </div>
+            <div class="col-lg-4 mb-4">
+                <h5>Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="software.html">Software</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-4 mb-4">
+                <h5>Contact Info</h5>
+                <p><i class="fas fa-map-marker-alt me-2"></i> 213 Banani, Gulshan, Dhaka</p>
+                <p><i class="fas fa-phone me-2"></i>+88 01677704161</p>
+                <p><i class="fas fa-envelope me-2"></i> info@neonextit.com</p>
+            </div>
+        </div>
+        <hr class="bg-secondary">
+        <div class="row mt-4">
+            <div class="col-12 text-center">
+                <p>&copy; 2024 NeoNext IT. All rights reserved.</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
